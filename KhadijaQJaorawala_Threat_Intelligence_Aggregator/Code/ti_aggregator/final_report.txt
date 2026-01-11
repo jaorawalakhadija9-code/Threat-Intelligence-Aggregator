@@ -1,0 +1,7 @@
+Threat Intelligence Aggregator Report
+====================================
+
+185.220.101.45 → Seen 1 times
+bad-site.net → Seen 1 times
+e99a18c428cb38d5f260853678922e03 → Seen 1 times
+malicious-domain.com → Seen 1 times

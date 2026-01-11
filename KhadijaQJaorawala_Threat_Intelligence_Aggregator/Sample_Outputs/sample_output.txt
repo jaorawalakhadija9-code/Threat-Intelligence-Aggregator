@@ -1,0 +1,74 @@
+===============================
+Threat Intelligence Aggregator
+===============================
+
+[+] Initializing Threat Intelligence Aggregator
+[+] Execution Environment: Kali Linux
+[+] Starting aggregation process
+
+------------------------------------------------
+[+] Loading Threat Intelligence Feeds
+------------------------------------------------
+[+] Feed 1 loaded successfully
+[+] Feed 2 loaded successfully
+[+] Feed 3 loaded successfully
+[+] Total feeds loaded: 3
+
+------------------------------------------------
+[+] Parsing Indicators of Compromise (IOCs)
+------------------------------------------------
+[+] Extracted IP Addresses
+[+] Extracted Domain Names
+[+] Extracted URLs
+
+[+] Total IOCs extracted: 12
+
+------------------------------------------------
+[+] Normalizing IOCs
+------------------------------------------------
+[+] Removing duplicate indicators
+[+] Standardizing IOC formats
+[+] Normalized IOCs count: 8
+
+------------------------------------------------
+[+] Correlating Indicators Across Feeds
+------------------------------------------------
+[+] Analyzing repeated indicators
+[+] Correlation completed
+
+Correlated Indicators:
+- 185.220.101.45  -> Seen 2 times
+- malicious-domain.com -> Seen 2 times
+- bad-site.net -> Seen 1 time
+- suspicious-ip.org -> Seen 1 time
+
+------------------------------------------------
+[+] Generating Blocklists
+------------------------------------------------
+[+] IP blocklist generated successfully
+[+] Domain blocklist generated successfully
+
+Generated Files:
+- ip_blocklist.txt
+- domain_blocklist.txt
+
+------------------------------------------------
+[+] Generating Final Threat Intelligence Report
+------------------------------------------------
+[+] Report generated: final_report.txt
+
+------------------------------------------------
+[+] Aggregation Process Completed Successfully
+------------------------------------------------
+
+Status: SUCCESS
+Execution finished without errors.
+
+Note:
+This output is generated for educational and
+defensive cybersecurity purposes only.
+No scanning or exploitation was performed.
+
+===============================
+END OF SAMPLE OUTPUT
+===============================
